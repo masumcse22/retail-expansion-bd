@@ -1,0 +1,31 @@
+location_id,area_name,city,division,tier,score_population,score_income,score_competitors,score_rent,score_traffic,location_score,rank
+LOC01,Gulshan,Dhaka,Dhaka,1,100.0,100.0,22.2,27.5,97.5,73.2,1
+LOC09,Malibagh,Dhaka,Dhaka,1,60.0,96.0,77.8,42.3,68.2,69.3,2
+LOC02,Banani,Dhaka,Dhaka,1,65.6,88.6,55.6,37.0,75.1,65.3,3
+LOC05,Bashundhara R/A,Dhaka,Dhaka,1,79.4,65.2,77.8,0.0,82.7,64.8,4
+LOC10,Wari,Dhaka,Dhaka,1,79.9,76.7,33.3,11.6,91.2,61.4,5
+LOC07,Mohammadpur,Dhaka,Dhaka,1,69.6,70.5,44.4,22.2,85.6,60.0,6
+LOC12,GEC Circle,Chittagong,Chittagong,2,43.8,68.3,88.9,51.9,46.4,59.3,7
+LOC17,Khulna Sadar,Khulna,Khulna,2,48.2,34.9,88.9,64.6,66.6,58.9,8
+LOC06,Mirpur,Dhaka,Dhaka,1,86.3,68.6,11.1,6.9,100.0,57.9,9
+LOC04,Uttara,Dhaka,Dhaka,1,60.1,88.9,22.2,28.6,87.7,57.7,10
+LOC14,Halishahar,Chittagong,Chittagong,2,39.6,60.0,77.8,46.0,52.9,54.3,11
+LOC19,Shaheb Bazar,Rajshahi,Rajshahi,2,45.6,61.5,66.7,57.1,41.6,54.1,12
+LOC03,Dhanmondi,Dhaka,Dhaka,1,64.2,83.8,11.1,23.3,77.5,53.4,13
+LOC13,Nasirabad,Chittagong,Chittagong,2,27.5,43.8,77.8,81.0,44.2,51.4,14
+LOC08,Motijheel,Dhaka,Dhaka,1,59.7,75.3,0.0,37.6,78.0,50.3,15
+LOC18,Boyra,Khulna,Khulna,2,39.5,44.1,55.6,54.5,53.9,48.1,16
+LOC15,Zindabazar,Sylhet,Sylhet,2,38.0,35.2,77.8,51.9,37.5,47.4,17
+LOC11,Agrabad,Chittagong,Chittagong,2,46.5,43.5,33.3,54.5,60.2,46.5,18
+LOC16,Amberkhana,Sylhet,Sylhet,2,39.4,46.0,33.3,73.0,40.1,44.6,19
+LOC28,Bogura Town,Bogura,Rajshahi,3,31.9,20.1,88.9,76.2,10.5,44.4,20
+LOC23,Narayanganj City,Narayanganj,Dhaka,2,16.8,40.2,66.7,56.1,49.1,42.2,21
+LOC22,Comilla Town,Comilla,Chittagong,3,20.2,23.3,66.7,83.1,30.8,41.1,22
+LOC24,Tongi,Gazipur,Dhaka,2,32.1,27.7,55.6,38.6,59.1,40.9,23
+LOC29,Mymensingh Town,Mymensingh,Mymensingh,3,0.0,43.5,88.9,84.7,8.2,40.4,24
+LOC21,Barisal Sadar,Barisal,Barisal,3,15.6,26.2,77.8,81.5,16.4,40.2,25
+LOC20,Rangpur Town,Rangpur,Rangpur,3,12.6,0.0,100.0,83.6,18.9,39.2,26
+LOC30,Feni Town,Feni,Chittagong,3,24.8,16.2,55.6,100.0,16.0,39.2,26
+LOC25,Savar,Dhaka,Dhaka,3,5.3,20.9,88.9,100.0,0.0,38.6,28
+LOC26,Cox's Bazar Town,Cox's Bazar,Chittagong,3,3.1,11.9,88.9,83.1,17.8,36.2,29
+LOC27,Jessore Town,Jessore,Khulna,3,8.0,23.2,66.7,77.8,3.3,32.5,30

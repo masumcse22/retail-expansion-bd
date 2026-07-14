@@ -1,0 +1,4 @@
+store_label,location_id,area_name,city,location_score,predicted_monthly_sales_bdt,year1_sales_bdt,year5_sales_bdt,initial_capex_bdt,npv_bdt,roi_5yr_pct,payback_period_years,breakeven_monthly_sales_bdt,annual_rent_bdt
+Store A,LOC01,Gulshan,Dhaka,73.2,2371770.0,28461240.0,38721203.0,8000000,516179.0,47.9,3.95,1987500.0,3960000
+Store B,LOC09,Malibagh,Dhaka,69.3,1754771.0,21057256.0,28648165.0,8000000,-5452362.0,-52.3,,1800000.0,3288000
+Store C,LOC02,Banani,Dhaka,65.3,1925684.0,23108213.0,31438469.0,8000000,-3963002.0,-27.3,,1868750.0,3528000

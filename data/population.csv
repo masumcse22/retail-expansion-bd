@@ -1,0 +1,31 @@
+location_id,area_name,city,population_density_per_sqkm,catchment_population_3km,household_count_3km,population_growth_rate_pct
+LOC01,Gulshan,Dhaka,18762,284249,67678,1.29
+LOC02,Banani,Dhaka,15400,207808,49478,2.1
+LOC03,Dhanmondi,Dhaka,19876,204633,48722,2.4
+LOC04,Uttara,Dhaka,20351,195587,46568,2.65
+LOC05,Bashundhara R/A,Dhaka,13122,238479,56781,2.73
+LOC06,Mirpur,Dhaka,14745,253869,60445,2.78
+LOC07,Mohammadpur,Dhaka,18320,216582,51567,2.09
+LOC08,Motijheel,Dhaka,17209,194795,46380,2.02
+LOC09,Malibagh,Dhaka,17958,195266,46492,2.81
+LOC10,Wari,Dhaka,15867,239518,57028,2.19
+LOC11,Agrabad,Chittagong,13898,165298,39357,1.53
+LOC12,GEC Circle,Chittagong,13644,159295,37927,1.62
+LOC13,Nasirabad,Chittagong,11865,123035,29294,1.75
+LOC14,Halishahar,Chittagong,14518,149965,35706,2.6
+LOC15,Zindabazar,Sylhet,12869,146501,34881,2.39
+LOC16,Amberkhana,Sylhet,9552,149561,35610,2.71
+LOC17,Khulna Sadar,Khulna,12622,169143,40272,2.04
+LOC18,Boyra,Khulna,9303,149708,35645,2.4
+LOC19,Shaheb Bazar,Rajshahi,13896,163367,38897,2.68
+LOC20,Rangpur Town,Rangpur,7075,90027,21435,2.11
+LOC21,Barisal Sadar,Barisal,6738,96674,23018,2.57
+LOC22,Comilla Town,Comilla,5498,106939,25462,1.9
+LOC23,Narayanganj City,Narayanganj,14756,99285,23639,2.08
+LOC24,Tongi,Gazipur,11314,133410,31764,2.07
+LOC25,Savar,Dhaka,6129,73889,17593,1.58
+LOC26,Cox's Bazar Town,Cox's Bazar,6320,68834,16389,2.59
+LOC27,Jessore Town,Jessore,8531,79746,18987,2.02
+LOC28,Bogura Town,Bogura,8114,132848,31630,2.31
+LOC29,Mymensingh Town,Mymensingh,8232,62025,14768,2.59
+LOC30,Feni Town,Feni,8277,117048,27869,2.57

@@ -1,0 +1,31 @@
+location_id,competitor_count_1km,nearest_competitor_distance_km,avg_competitor_market_share_pct,dominant_competitor_brand
+LOC01,8,2.41,30.9,None Major
+LOC02,5,0.24,23.0,Shwapno
+LOC03,9,0.54,57.4,Daily Shopping
+LOC04,8,0.47,51.9,Meena Bazar
+LOC05,3,0.98,17.4,Meena Bazar
+LOC06,9,0.8,39.9,Agora
+LOC07,6,1.76,33.4,Meena Bazar
+LOC08,10,0.15,56.2,Unimart
+LOC09,3,0.79,14.0,None Major
+LOC10,7,0.33,38.0,Daily Shopping
+LOC11,7,0.75,24.7,Local Chain
+LOC12,2,4.36,8.3,Unimart
+LOC13,3,0.57,15.2,Shwapno
+LOC14,3,1.24,12.0,Shwapno
+LOC15,3,0.67,12.0,Meena Bazar
+LOC16,7,0.21,42.1,Meena Bazar
+LOC17,2,0.1,12.9,Local Chain
+LOC18,5,1.64,25.8,Local Chain
+LOC19,4,0.1,24.1,Local Chain
+LOC20,1,0.28,6.5,Daily Shopping
+LOC21,3,1.3,11.8,Unimart
+LOC22,4,0.53,19.4,Daily Shopping
+LOC23,4,0.64,18.7,Agora
+LOC24,5,0.66,18.7,Daily Shopping
+LOC25,2,0.1,11.5,Local Chain
+LOC26,2,3.15,9.6,Local Chain
+LOC27,4,5.0,19.6,Daily Shopping
+LOC28,2,0.98,7.9,Shwapno
+LOC29,2,0.59,8.1,Local Chain
+LOC30,5,3.24,31.1,Agora
